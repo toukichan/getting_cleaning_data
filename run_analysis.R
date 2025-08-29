@@ -77,3 +77,12 @@ if (!file.exists(file_name)) {
 } else {
   message("File '", file_name, "' already exists. Skipping save.")
 }
+
+#Step 5c: Save the indepedent dataset as .txt files
+file_name <- "tidy_dataset.txt"
+if (!file.exists(file_name)) {
+  write.table(summary_dataset, file_name, row.name = FALSE)
+  message("File saved as ", file_name)
+} else {
+  message("File '", file_name, "' already exists. Skipping save.")
+}
